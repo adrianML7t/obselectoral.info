@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+raw_data/
+*.sav
+.vercel/
+.vercel
+.agents/
+Nueva carpeta/
+public/data/geo/[0-9][0-9].geojson

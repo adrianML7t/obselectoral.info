@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  a[href],
+  button:not(:disabled),
+  select:not(:disabled),
+  summary,
+  label[for],
+  input[type='checkbox']:not(:disabled),
+  input[type='radio']:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  [role='tab']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  :where(a[href], button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid #0f172a;
+    outline-offset: 2px;
+  }
+
+  select:focus-visible {
+    outline: 2px solid #0f172a;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Doble filete clásico de cabecera de prensa de datos */
+.editorial-double-rule {
+  border-top: 2px solid #0f172a;
+  box-shadow: inset 0 3px 0 0 #ffffff, inset 0 4px 0 0 #0f172a;
+}
+
+/* Trama editorial sutil para celdas/gráficos bloqueados por muestra insuficiente (n < 50) */
+.embargo-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(159, 18, 57, 0.045),
+    rgba(159, 18, 57, 0.045) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+.leaflet-container {
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  background-color: #edf1f5;
+}
+
+.leaflet-tooltip.editorial-tooltip {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 2px;
+  color: #f8fafc;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.35);
+  padding: 9px 11px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.leaflet-tooltip-top.editorial-tooltip::before {
+  border-top-color: #0f172a;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #94a3b8 !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+.leaflet-control-zoom a {
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+  border-radius: 0 !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  color: #334155 !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+@keyframes introFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes introRuleExpand {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.intro-fade-map {
+  animation: introFadeUp 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.intro-rule-draw {
+  transform-origin: center;
+  animation: introRuleExpand 420ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+.intro-fade-title {
+  animation: introFadeUp 850ms cubic-bezier(0.22, 1, 0.36, 1) 500ms both;
+}
+
+.intro-fade-author {
+  animation: introFadeUp 850ms cubic-bezier(0.22, 1, 0.36, 1) 1050ms both;
+}

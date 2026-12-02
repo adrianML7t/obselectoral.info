@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-01T01:30:00Z",
+  "is_demo_data": false,
+  "coverage": {
+    "provinces": 52,
+    "municipalities": 8131,
+    "sections": 36460
+  },
+  "elections": {
+    "2023": {
+      "label": "Generales 23J 2023 (Oficial Infoelectoral + INE)",
+      "municipal_ready": true,
+      "sections_ready": true,
+      "sections_partitioned": true,
+      "cis_ready": false,
+      "cis_study_id": "3420",
+      "cis_sample_size": 0,
+      "municipalities_count": 8131,
+      "sections_count": 36460
+    },
+    "2026": {
+      "label": "Generales 29N 2026 (Provisional 99,99% · Interior)",
+      "municipal_ready": true,
+      "sections_ready": false,
+      "sections_partitioned": false,
+      "cis_ready": false,
+      "cis_study_id": "29N-POST",
+      "cis_sample_size": 0,
+      "municipalities_count": 8132,
+      "sections_count": 0
+    }
+  },
+  "ine_reference": {
+    "adrh_year": 2024,
+    "census_year": 2024
+  }
+}

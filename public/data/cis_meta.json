@@ -1,0 +1,182 @@
+{
+  "studies": {
+    "2023": {
+      "study_id": "3420",
+      "title": "Postelectoral Elecciones Generales 23J 2023 (Modelo CIS 3420)",
+      "sample_size": 10000,
+      "previous_election_label": "Generales 10N 2019",
+      "official_targets": {
+        "PP": 0.228,
+        "PSOE": 0.219,
+        "VOX": 0.086,
+        "SUMAR": 0.085,
+        "ERC": 0.013,
+        "JUNTS": 0.011,
+        "BILDU": 0.01,
+        "PNV": 0.008,
+        "BNG": 0.005,
+        "OTROS": 0.032,
+        "ABST": 0.303
+      }
+    },
+    "2026": {
+      "study_id": "29N-POST",
+      "title": "Postelectoral Elecciones Generales 29N 2026 (Dataset demo calibrado)",
+      "sample_size": 10000,
+      "previous_election_label": "Generales 23J 2023",
+      "official_targets": {
+        "PP": 0.242,
+        "PSOE": 0.204,
+        "VOX": 0.097,
+        "SUMAR": 0.068,
+        "ERC": 0.011,
+        "JUNTS": 0.013,
+        "BILDU": 0.012,
+        "PNV": 0.008,
+        "BNG": 0.007,
+        "OTROS": 0.035,
+        "ABST": 0.303
+      }
+    }
+  },
+  "dimensions": {
+    "sex": {
+      "label": "Sexo",
+      "options": [
+        {
+          "value": "M",
+          "label": "Hombre"
+        },
+        {
+          "value": "F",
+          "label": "Mujer"
+        }
+      ]
+    },
+    "age": {
+      "label": "Franja de edad",
+      "options": [
+        {
+          "value": "18-24",
+          "label": "18–24 años"
+        },
+        {
+          "value": "25-34",
+          "label": "25–34 años"
+        },
+        {
+          "value": "35-44",
+          "label": "35–44 años"
+        },
+        {
+          "value": "45-54",
+          "label": "45–54 años"
+        },
+        {
+          "value": "55-64",
+          "label": "55–64 años"
+        },
+        {
+          "value": "65+",
+          "label": "65+ años"
+        }
+      ]
+    },
+    "edu": {
+      "label": "Nivel de estudios",
+      "options": [
+        {
+          "value": "primaria",
+          "label": "Primaria o menos"
+        },
+        {
+          "value": "secundaria",
+          "label": "Secundaria / FP / Bach."
+        },
+        {
+          "value": "superior",
+          "label": "Estudios superiores"
+        }
+      ]
+    },
+    "lab": {
+      "label": "Situación laboral",
+      "options": [
+        {
+          "value": "asalariado",
+          "label": "Asalariado"
+        },
+        {
+          "value": "autonomo",
+          "label": "Autónomo"
+        },
+        {
+          "value": "parado",
+          "label": "Parado"
+        },
+        {
+          "value": "jubilado",
+          "label": "Jubilado"
+        },
+        {
+          "value": "estudiante_otros",
+          "label": "Estudiante / Otros"
+        }
+      ]
+    },
+    "cls": {
+      "label": "Clase social subjetiva",
+      "options": [
+        {
+          "value": "alta",
+          "label": "Alta / Media-alta"
+        },
+        {
+          "value": "media",
+          "label": "Media"
+        },
+        {
+          "value": "trabajadora",
+          "label": "Trabajadora / Obrera"
+        }
+      ]
+    },
+    "ccaa": {
+      "label": "Comunidad Autónoma",
+      "options": [
+        {
+          "value": "MD",
+          "label": "Comunidad de Madrid"
+        },
+        {
+          "value": "CT",
+          "label": "Cataluña"
+        },
+        {
+          "value": "VC",
+          "label": "Comunitat Valenciana"
+        },
+        {
+          "value": "AN",
+          "label": "Andalucía"
+        },
+        {
+          "value": "PV",
+          "label": "País Vasco"
+        },
+        {
+          "value": "GA",
+          "label": "Galicia"
+        },
+        {
+          "value": "AR",
+          "label": "Aragón"
+        },
+        {
+          "value": "OT",
+          "label": "Resto de CCAA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+pandas>=2.1.0
+numpy>=1.26.0
+pytest>=8.0.0
+# Opcional: habilitar solo si se ingieren ficheros .sav (SPSS) reales del CIS
+# pyreadstat>=1.2.7

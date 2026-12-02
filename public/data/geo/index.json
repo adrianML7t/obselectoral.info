@@ -1,0 +1,626 @@
+[
+  {
+    "prov_code": "01",
+    "province": "Araba/Álava",
+    "ccaa": "País Vasco",
+    "center": [
+      42.8448,
+      -2.7609
+    ],
+    "zoom": 10,
+    "geo_file": "geo/01.geojson",
+    "sections_count": 240
+  },
+  {
+    "prov_code": "02",
+    "province": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "center": [
+      38.7226,
+      -1.8993
+    ],
+    "zoom": 9,
+    "geo_file": "geo/02.geojson",
+    "sections_count": 296
+  },
+  {
+    "prov_code": "03",
+    "province": "Alacant/Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "center": [
+      38.3656,
+      -0.4304
+    ],
+    "zoom": 9,
+    "geo_file": "geo/03.geojson",
+    "sections_count": 1236
+  },
+  {
+    "prov_code": "04",
+    "province": "Almería",
+    "ccaa": "Andalucía",
+    "center": [
+      37.2985,
+      -2.3852
+    ],
+    "zoom": 9,
+    "geo_file": "geo/04.geojson",
+    "sections_count": 462
+  },
+  {
+    "prov_code": "05",
+    "province": "Ávila",
+    "ccaa": "Castilla y León",
+    "center": [
+      40.6233,
+      -4.9489
+    ],
+    "zoom": 9,
+    "geo_file": "geo/05.geojson",
+    "sections_count": 310
+  },
+  {
+    "prov_code": "06",
+    "province": "Badajoz",
+    "ccaa": "Extremadura",
+    "center": [
+      38.6962,
+      -5.9919
+    ],
+    "zoom": 9,
+    "geo_file": "geo/06.geojson",
+    "sections_count": 551
+  },
+  {
+    "prov_code": "07",
+    "province": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "center": [
+      39.365,
+      2.7706
+    ],
+    "zoom": 9,
+    "geo_file": "geo/07.geojson",
+    "sections_count": 670
+  },
+  {
+    "prov_code": "08",
+    "province": "Barcelona",
+    "ccaa": "Cataluña",
+    "center": [
+      41.7595,
+      2.0694
+    ],
+    "zoom": 9,
+    "geo_file": "geo/08.geojson",
+    "sections_count": 3649
+  },
+  {
+    "prov_code": "09",
+    "province": "Burgos",
+    "ccaa": "Castilla y León",
+    "center": [
+      42.3247,
+      -3.4264
+    ],
+    "zoom": 9,
+    "geo_file": "geo/09.geojson",
+    "sections_count": 582
+  },
+  {
+    "prov_code": "10",
+    "province": "Cáceres",
+    "ccaa": "Extremadura",
+    "center": [
+      39.7591,
+      -6.2487
+    ],
+    "zoom": 9,
+    "geo_file": "geo/10.geojson",
+    "sections_count": 412
+  },
+  {
+    "prov_code": "11",
+    "province": "Cádiz",
+    "ccaa": "Andalucía",
+    "center": [
+      36.5263,
+      -5.7648
+    ],
+    "zoom": 9,
+    "geo_file": "geo/11.geojson",
+    "sections_count": 926
+  },
+  {
+    "prov_code": "12",
+    "province": "Castelló/Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "center": [
+      40.2516,
+      -0.0788
+    ],
+    "zoom": 9,
+    "geo_file": "geo/12.geojson",
+    "sections_count": 444
+  },
+  {
+    "prov_code": "13",
+    "province": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "center": [
+      38.9598,
+      -3.8424
+    ],
+    "zoom": 9,
+    "geo_file": "geo/13.geojson",
+    "sections_count": 419
+  },
+  {
+    "prov_code": "14",
+    "province": "Córdoba",
+    "ccaa": "Andalucía",
+    "center": [
+      37.9567,
+      -4.7934
+    ],
+    "zoom": 9,
+    "geo_file": "geo/14.geojson",
+    "sections_count": 620
+  },
+  {
+    "prov_code": "15",
+    "province": "A Coruña",
+    "ccaa": "Galicia",
+    "center": [
+      43.1519,
+      -8.4806
+    ],
+    "zoom": 9,
+    "geo_file": "geo/15.geojson",
+    "sections_count": 882
+  },
+  {
+    "prov_code": "16",
+    "province": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "center": [
+      39.9427,
+      -2.1563
+    ],
+    "zoom": 9,
+    "geo_file": "geo/16.geojson",
+    "sections_count": 310
+  },
+  {
+    "prov_code": "17",
+    "province": "Girona",
+    "ccaa": "Cataluña",
+    "center": [
+      42.0721,
+      2.5235
+    ],
+    "zoom": 9,
+    "geo_file": "geo/17.geojson",
+    "sections_count": 536
+  },
+  {
+    "prov_code": "18",
+    "province": "Granada",
+    "ccaa": "Andalucía",
+    "center": [
+      37.3886,
+      -3.2677
+    ],
+    "zoom": 9,
+    "geo_file": "geo/18.geojson",
+    "sections_count": 672
+  },
+  {
+    "prov_code": "19",
+    "province": "Guadalajara",
+    "ccaa": "Castilla-La Mancha",
+    "center": [
+      40.7424,
+      -2.5384
+    ],
+    "zoom": 9,
+    "geo_file": "geo/19.geojson",
+    "sections_count": 400
+  },
+  {
+    "prov_code": "20",
+    "province": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "center": [
+      43.1636,
+      -2.1654
+    ],
+    "zoom": 10,
+    "geo_file": "geo/20.geojson",
+    "sections_count": 547
+  },
+  {
+    "prov_code": "21",
+    "province": "Huelva",
+    "ccaa": "Andalucía",
+    "center": [
+      37.5015,
+      -6.8223
+    ],
+    "zoom": 9,
+    "geo_file": "geo/21.geojson",
+    "sections_count": 371
+  },
+  {
+    "prov_code": "22",
+    "province": "Huesca",
+    "ccaa": "Aragón",
+    "center": [
+      42.1362,
+      -0.0812
+    ],
+    "zoom": 9,
+    "geo_file": "geo/22.geojson",
+    "sections_count": 286
+  },
+  {
+    "prov_code": "23",
+    "province": "Jaén",
+    "ccaa": "Andalucía",
+    "center": [
+      37.9459,
+      -3.3666
+    ],
+    "zoom": 9,
+    "geo_file": "geo/23.geojson",
+    "sections_count": 501
+  },
+  {
+    "prov_code": "24",
+    "province": "León",
+    "ccaa": "Castilla y León",
+    "center": [
+      42.6339,
+      -5.9058
+    ],
+    "zoom": 9,
+    "geo_file": "geo/24.geojson",
+    "sections_count": 447
+  },
+  {
+    "prov_code": "25",
+    "province": "Lleida",
+    "ccaa": "Cataluña",
+    "center": [
+      42.0678,
+      1.0879
+    ],
+    "zoom": 9,
+    "geo_file": "geo/25.geojson",
+    "sections_count": 388
+  },
+  {
+    "prov_code": "26",
+    "province": "La Rioja",
+    "ccaa": "La Rioja",
+    "center": [
+      42.2816,
+      -2.4068
+    ],
+    "zoom": 9,
+    "geo_file": "geo/26.geojson",
+    "sections_count": 344
+  },
+  {
+    "prov_code": "27",
+    "province": "Lugo",
+    "ccaa": "Galicia",
+    "center": [
+      43.0395,
+      -7.4075
+    ],
+    "zoom": 9,
+    "geo_file": "geo/27.geojson",
+    "sections_count": 277
+  },
+  {
+    "prov_code": "28",
+    "province": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "center": [
+      40.5253,
+      -3.816
+    ],
+    "zoom": 9,
+    "geo_file": "geo/28.geojson",
+    "sections_count": 4480
+  },
+  {
+    "prov_code": "29",
+    "province": "Málaga",
+    "ccaa": "Andalucía",
+    "center": [
+      36.7964,
+      -4.6889
+    ],
+    "zoom": 9,
+    "geo_file": "geo/29.geojson",
+    "sections_count": 1084
+  },
+  {
+    "prov_code": "30",
+    "province": "Murcia",
+    "ccaa": "Región de Murcia",
+    "center": [
+      38.0645,
+      -1.5162
+    ],
+    "zoom": 9,
+    "geo_file": "geo/30.geojson",
+    "sections_count": 1223
+  },
+  {
+    "prov_code": "31",
+    "province": "Navarra",
+    "ccaa": "Comunidad Foral de Navarra",
+    "center": [
+      42.6121,
+      -1.6126
+    ],
+    "zoom": 9,
+    "geo_file": "geo/31.geojson",
+    "sections_count": 578
+  },
+  {
+    "prov_code": "32",
+    "province": "Ourense",
+    "ccaa": "Galicia",
+    "center": [
+      42.193,
+      -7.5503
+    ],
+    "zoom": 9,
+    "geo_file": "geo/32.geojson",
+    "sections_count": 257
+  },
+  {
+    "prov_code": "33",
+    "province": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "center": [
+      43.272,
+      -5.8465
+    ],
+    "zoom": 9,
+    "geo_file": "geo/33.geojson",
+    "sections_count": 832
+  },
+  {
+    "prov_code": "34",
+    "province": "Palencia",
+    "ccaa": "Castilla y León",
+    "center": [
+      42.4096,
+      -4.4607
+    ],
+    "zoom": 9,
+    "geo_file": "geo/34.geojson",
+    "sections_count": 275
+  },
+  {
+    "prov_code": "35",
+    "province": "Las Palmas",
+    "ccaa": "Canarias",
+    "center": [
+      28.5127,
+      -14.6271
+    ],
+    "zoom": 9,
+    "geo_file": "geo/35.geojson",
+    "sections_count": 715
+  },
+  {
+    "prov_code": "36",
+    "province": "Pontevedra",
+    "ccaa": "Galicia",
+    "center": [
+      42.3651,
+      -8.4053
+    ],
+    "zoom": 10,
+    "geo_file": "geo/36.geojson",
+    "sections_count": 727
+  },
+  {
+    "prov_code": "37",
+    "province": "Salamanca",
+    "ccaa": "Castilla y León",
+    "center": [
+      40.7666,
+      -6.0106
+    ],
+    "zoom": 9,
+    "geo_file": "geo/37.geojson",
+    "sections_count": 532
+  },
+  {
+    "prov_code": "38",
+    "province": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "center": [
+      28.2476,
+      -17.1403
+    ],
+    "zoom": 9,
+    "geo_file": "geo/38.geojson",
+    "sections_count": 681
+  },
+  {
+    "prov_code": "39",
+    "province": "Cantabria",
+    "ccaa": "Cantabria",
+    "center": [
+      43.136,
+      -4.0007
+    ],
+    "zoom": 9,
+    "geo_file": "geo/39.geojson",
+    "sections_count": 460
+  },
+  {
+    "prov_code": "40",
+    "province": "Segovia",
+    "ccaa": "Castilla y León",
+    "center": [
+      41.1095,
+      -3.9657
+    ],
+    "zoom": 9,
+    "geo_file": "geo/40.geojson",
+    "sections_count": 276
+  },
+  {
+    "prov_code": "41",
+    "province": "Sevilla",
+    "ccaa": "Andalucía",
+    "center": [
+      37.5198,
+      -5.5959
+    ],
+    "zoom": 9,
+    "geo_file": "geo/41.geojson",
+    "sections_count": 1365
+  },
+  {
+    "prov_code": "42",
+    "province": "Soria",
+    "ccaa": "Castilla y León",
+    "center": [
+      41.6016,
+      -2.6629
+    ],
+    "zoom": 9,
+    "geo_file": "geo/42.geojson",
+    "sections_count": 216
+  },
+  {
+    "prov_code": "43",
+    "province": "Tarragona",
+    "ccaa": "Cataluña",
+    "center": [
+      41.0528,
+      0.9063
+    ],
+    "zoom": 9,
+    "geo_file": "geo/43.geojson",
+    "sections_count": 542
+  },
+  {
+    "prov_code": "44",
+    "province": "Teruel",
+    "ccaa": "Aragón",
+    "center": [
+      40.6005,
+      -0.7565
+    ],
+    "zoom": 9,
+    "geo_file": "geo/44.geojson",
+    "sections_count": 284
+  },
+  {
+    "prov_code": "45",
+    "province": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "center": [
+      39.7882,
+      -4.137
+    ],
+    "zoom": 9,
+    "geo_file": "geo/45.geojson",
+    "sections_count": 530
+  },
+  {
+    "prov_code": "46",
+    "province": "València/Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "center": [
+      39.4492,
+      -0.7768
+    ],
+    "zoom": 9,
+    "geo_file": "geo/46.geojson",
+    "sections_count": 1827
+  },
+  {
+    "prov_code": "47",
+    "province": "Valladolid",
+    "ccaa": "Castilla y León",
+    "center": [
+      41.7055,
+      -4.7507
+    ],
+    "zoom": 9,
+    "geo_file": "geo/47.geojson",
+    "sections_count": 565
+  },
+  {
+    "prov_code": "48",
+    "province": "Bizkaia",
+    "ccaa": "País Vasco",
+    "center": [
+      43.2194,
+      -2.931
+    ],
+    "zoom": 10,
+    "geo_file": "geo/48.geojson",
+    "sections_count": 929
+  },
+  {
+    "prov_code": "49",
+    "province": "Zamora",
+    "ccaa": "Castilla y León",
+    "center": [
+      41.6857,
+      -6.1315
+    ],
+    "zoom": 9,
+    "geo_file": "geo/49.geojson",
+    "sections_count": 319
+  },
+  {
+    "prov_code": "50",
+    "province": "Zaragoza",
+    "ccaa": "Aragón",
+    "center": [
+      41.8402,
+      -0.8939
+    ],
+    "zoom": 9,
+    "geo_file": "geo/50.geojson",
+    "sections_count": 885
+  },
+  {
+    "prov_code": "51",
+    "province": "Ceuta",
+    "ccaa": "Ceuta",
+    "center": [
+      35.8945,
+      -5.3301
+    ],
+    "zoom": 12,
+    "geo_file": "geo/51.geojson",
+    "sections_count": 56
+  },
+  {
+    "prov_code": "52",
+    "province": "Melilla",
+    "ccaa": "Melilla",
+    "center": [
+      35.2929,
+      -2.9467
+    ],
+    "zoom": 12,
+    "geo_file": "geo/52.geojson",
+    "sections_count": 44
+  }
+]
