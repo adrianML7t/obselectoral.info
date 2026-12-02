@@ -188,7 +188,7 @@ export function SectionDetailDrawer({
                   </div>
                   <div className="h-1.5 w-full bg-slate-100">
                     <div
-                      className="h-full transition-all duration-300"
+                      className="h-full transition-[width] duration-300"
                       style={{
                         width: `${Math.min(100, row.pct)}%`,
                         backgroundColor: PARTIES[row.party].color,

@@ -699,7 +699,7 @@ export function TerritorialView({
         <div role="status" aria-live="polite" className="border-t-2 border-slate-950 bg-white px-5 py-8">
           <p className="font-mono text-[11px] font-bold uppercase tracking-wide text-[#B91C1C]">Cargando ámbito</p>
           <p className="mt-1.5 font-serif text-xl font-bold text-slate-950">
-            Cargando resultados territoriales e indicadores INE de {activeScopeLabel}...
+            Cargando resultados territoriales e indicadores INE de {activeScopeLabel}…
           </p>
         </div>
       ) : (
@@ -788,10 +788,13 @@ export function TerritorialView({
             />
             <input
               id="territorial-search"
+              name="territorialSearch"
               type="search"
+              autoComplete="off"
+              spellCheck={false}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Buscar municipio o CUSEC..."
+              placeholder="Buscar municipio o CUSEC…"
               className="min-h-[38px] w-full border border-slate-300 bg-white py-1 pl-8 pr-3 text-xs text-slate-950 placeholder:text-slate-500 focus:border-slate-950 sm:min-h-[32px]"
             />
             {searchQuery.trim().length >= 2 && (

@@ -121,7 +121,7 @@ export function App() {
               Inicializando observatorio
             </p>
             <p className="mt-2 font-serif text-xl font-bold text-slate-950">
-              Cargando configuración electoral (manifest.json) y capas de datos...
+              Cargando configuración electoral (manifest.json) y capas de datos…
             </p>
             <p className="mt-1 text-xs text-slate-600">
               Verificando disponibilidad de Infoelectoral, indicadores censales del INE y microdatos del CIS.
@@ -161,7 +161,7 @@ export function App() {
                   Cargando sección
                 </p>
                 <p className="mt-1.5 font-serif text-xl font-bold text-slate-950">
-                  Preparando vista y gráficos interactivos...
+                  Preparando vista y gráficos interactivos…
                 </p>
               </div>
             }

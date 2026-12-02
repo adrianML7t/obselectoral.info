@@ -69,7 +69,7 @@ export function IntroSplash({ forceShow, onComplete }: IntroSplashProps) {
       aria-modal="true"
       aria-label="Portada de entrada del Observatorio Electoral"
       onClick={dismiss}
-      className={`fixed inset-0 z-50 flex cursor-pointer flex-col items-center justify-center bg-white px-6 text-center transition-opacity duration-500 ${
+      className={`fixed inset-0 z-50 flex cursor-pointer flex-col items-center justify-center overscroll-contain bg-white px-6 text-center transition-opacity duration-500 ${
         fading ? 'pointer-events-none opacity-0' : 'opacity-100'
       }`}
     >

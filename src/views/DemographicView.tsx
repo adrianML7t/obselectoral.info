@@ -338,7 +338,7 @@ export function DemographicView({
                               color: PARTIES[party].textColor,
                             }}
                             title={`${cat.label} · ${PARTIES[party].name}: ${pct.toFixed(1)}%`}
-                            className="flex items-center justify-center overflow-hidden px-1 font-mono text-[10px] font-semibold tabular-nums transition-all duration-300"
+                            className="flex items-center justify-center overflow-hidden px-1 font-mono text-[10px] font-semibold tabular-nums transition-[width] duration-300"
                           >
                             {pct >= 7 ? `${PARTIES[party].shortName} ${pct.toFixed(0)}%` : ''}
                           </div>

@@ -260,7 +260,7 @@ export function TerritorialDistributionChart({
       <div className="flex flex-col border border-slate-300 bg-white">
         <div className="flex flex-col gap-2.5 border-b border-slate-200 px-3 py-2.5 lg:flex-row lg:items-center lg:justify-between sm:px-3.5">
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-2">
-            <label className="inline-flex min-h-[38px] w-full min-w-0 items-center gap-1.5 border-b border-slate-300 pb-0.5 text-xs focus-within:border-slate-950 sm:min-h-[34px] sm:w-auto">
+            <label className="inline-flex min-h-[38px] w-full min-w-0 items-center gap-1.5 border-b border-slate-300 pb-0.5 text-xs focus-within:border-slate-950 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-slate-950 sm:min-h-[34px] sm:w-auto">
               <span className="shrink-0 font-mono text-[10px] uppercase text-slate-600">Eje X:</span>
               <select
                 aria-label="Variable socioeconómica del eje X"

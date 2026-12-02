@@ -288,7 +288,7 @@ export function ProvincesMapView({
       <div role="status" aria-live="polite" className="border-t-2 border-slate-950 bg-white px-5 py-8">
         <p className="font-mono text-[11px] font-bold uppercase tracking-wide text-[#B91C1C]">Vista 01 · España</p>
         <p className="mt-2 font-serif text-xl font-bold text-slate-950">
-          Cargando cartografía de las 52 provincias y reparto de 350 escaños...
+          Cargando cartografía de las 52 provincias y reparto de 350 escaños…
         </p>
         <p className="mt-1 text-xs text-slate-600">
           Preparando geometrías provinciales y cálculo D'Hondt por circunscripción.
@@ -346,7 +346,7 @@ export function ProvincesMapView({
             aria-label="Controles del mapa provincial de España"
             className="flex flex-wrap items-center gap-x-4 gap-y-2 border border-slate-300 bg-white px-3 py-2"
           >
-            <label className="inline-flex min-h-[36px] items-center gap-1.5 border-b border-slate-400 pb-0.5 text-xs focus-within:border-slate-950 sm:min-h-[30px]">
+            <label className="inline-flex min-h-[36px] items-center gap-1.5 border-b border-slate-400 pb-0.5 text-xs focus-within:border-slate-950 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-slate-950 sm:min-h-[30px]">
               <span className="font-mono text-[10px] uppercase text-slate-600">Ver:</span>
               <select
                 aria-label="Modo de coloración del mapa provincial"
@@ -407,7 +407,7 @@ export function ProvincesMapView({
 
           {/* Selector de provincia en la parte inferior del mapa */}
           <div className="flex items-center justify-between gap-2 border border-slate-200 bg-white/80 px-3 py-2">
-            <label className="inline-flex min-h-[36px] w-full items-center gap-1.5 border-b border-slate-300 pb-0.5 text-xs focus-within:border-slate-950 sm:min-h-[30px] sm:w-auto">
+            <label className="inline-flex min-h-[36px] w-full items-center gap-1.5 border-b border-slate-300 pb-0.5 text-xs focus-within:border-slate-950 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-slate-950 sm:min-h-[30px] sm:w-auto">
               <span className="font-mono text-[10px] uppercase text-slate-600">Provincia:</span>
               <select
                 aria-label="Seleccionar provincia de España"
@@ -646,7 +646,7 @@ export function ProvincesMapView({
 
                     <div className="h-1.5 w-full bg-slate-100">
                       <div
-                        className="h-full transition-all duration-300"
+                        className="h-full transition-[width] duration-300"
                         style={{
                           width: `${Math.min(100, row.pct)}%`,
                           backgroundColor: PARTIES[row.party].color,
@@ -833,10 +833,13 @@ export function ProvincesMapView({
               />
               <input
                 id="province-table-filter"
+                name="provinceFilter"
                 type="search"
+                autoComplete="off"
+                spellCheck={false}
                 value={tableFilter}
                 onChange={(e) => setTableFilter(e.target.value)}
-                placeholder="Filtrar provincia o CCAA..."
+                placeholder="Filtrar provincia o CCAA…"
                 className="min-h-[38px] w-full border border-slate-300 bg-white py-1 pl-8 pr-3 text-xs text-slate-950 placeholder:text-slate-500 focus:border-slate-950 sm:min-h-[32px]"
               />
             </div>

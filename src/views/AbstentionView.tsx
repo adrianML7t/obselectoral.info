@@ -259,7 +259,7 @@ export function AbstentionView({ electionMode, manifest }: AbstentionViewProps) 
           Abstención y voto en blanco
         </p>
         <p className="mt-1.5 font-serif text-xl font-bold text-slate-950">
-          Calculando simulación D&apos;Hondt en las 52 circunscripciones...
+          Calculando simulación D&apos;Hondt en las 52 circunscripciones…
         </p>
       </div>
     );
@@ -705,10 +705,13 @@ export function AbstentionView({ electionMode, manifest }: AbstentionViewProps) 
               />
               <input
                 id="abstention-province-filter"
+                name="abstentionProvinceFilter"
                 type="search"
+                autoComplete="off"
+                spellCheck={false}
                 value={filterText}
                 onChange={(e) => setFilterText(e.target.value)}
-                placeholder="Filtrar provincia o CCAA..."
+                placeholder="Filtrar provincia o CCAA…"
                 className="min-h-[44px] w-full border border-slate-400 bg-white py-1.5 pl-8 pr-3 text-xs text-slate-950 placeholder:text-slate-600 focus:border-slate-950 sm:min-h-[34px]"
               />
             </div>

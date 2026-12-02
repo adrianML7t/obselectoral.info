@@ -238,7 +238,7 @@ export function OnboardingTour({
       role="dialog"
       aria-modal="true"
       aria-label={`${badgeLabel}: ${currentStep.title}`}
-      className="fixed inset-0 z-50"
+      className="fixed inset-0 z-50 overscroll-contain"
     >
       {/* Fondo atenuado en 4 cuadrantes alrededor del elemento resaltado (para que quede 100% nítido) */}
       {rect ? (
@@ -268,7 +268,7 @@ export function OnboardingTour({
             aria-hidden="true"
           />
           <div
-            className="pointer-events-none fixed border-2 border-[#B91C1C] shadow-[0_0_0_2px_rgba(255,255,255,0.95)] transition-all duration-200"
+            className="pointer-events-none fixed border-2 border-[#B91C1C] shadow-[0_0_0_2px_rgba(255,255,255,0.95)] transition-[top,left,width,height] duration-200"
             style={{
               top: rect.top,
               left: rect.left,
@@ -296,7 +296,7 @@ export function OnboardingTour({
         {/* Barra fina de progreso */}
         <div className="mb-3 h-0.5 w-full bg-slate-200" aria-hidden="true">
           <div
-            className="h-full bg-[#B91C1C] transition-all duration-200"
+            className="h-full bg-[#B91C1C] transition-[width] duration-200"
             style={{ width: `${((stepIdx + 1) / activeSteps.length) * 100}%` }}
           />
         </div>
