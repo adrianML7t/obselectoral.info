@@ -4,6 +4,27 @@ Aplicación web interactiva de periodismo de datos para explorar los resultados 
 
 **Web en producción:** [https://www.obselectoral.info](https://www.obselectoral.info)
 
+![Mapa interactivo de España en obselectoral.info](docs/screenshots/01-mapa-espana.png)
+
+---
+
+## Capturas de la aplicación
+
+### 01 · Mapa de España y comparativa 29N vs 23J
+Mapa SVG propio de las 52 circunscripciones con ficha provincial, cálculo del último escaño D'Hondt en juego y modo comparativo de crecimiento de voto por partido.
+
+![Comparativa de crecimiento de voto 29N vs 23J](docs/screenshots/02-comparativa-29n-23j.png)
+
+### 02 · Voto por situación socioeconómica (INE 2024)
+Nube de puntos, barras por deciles (100%) y curvas sobre los 8.132 municipios (y 36.460 secciones censales en 23J) cruzados con renta neta por hogar/persona, tasa de paro y porcentaje de autónomos del INE.
+
+![Voto por situación socioeconómica en los 8.132 municipios](docs/screenshots/03-voto-situacion.png)
+
+### 03 · Simulador de abstención y voto en blanco
+Simulación contrafactual D'Hondt en las 52 provincias (Abstención + Blanco, Solo Abstención y Solo Voto en blanco), impacto por partido y sección sobre Escaños en Blanco (EB).
+
+![Simulador D'Hondt de abstención y voto en blanco](docs/screenshots/04-abstencion-blanco.png)
+
 ---
 
 ## Qué incluye la aplicación

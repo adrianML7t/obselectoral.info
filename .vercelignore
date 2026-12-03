@@ -1,6 +1,7 @@
 etl/
 tests/
 raw_data/
+docs/
 .agents/
 anti-slop/
 DESIGN.md
